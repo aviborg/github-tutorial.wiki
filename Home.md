@@ -8,7 +8,7 @@ with tutorial chapters and working examples in the
 
 - [Getting Started](Getting-Started) explains how to follow the tutorial or run
   the example on your computer.
-- [Tutorial chapters](https://github.com/aviborg/github-tutorial/tree/main/docs)
+- [The tutorial](https://aviborg.github.io/github-tutorial/)
   cover GitHub features in more detail.
 
 The tutorial follows the DevOps loop:
